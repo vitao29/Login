@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Bitter', serif;
+}
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(img/istockphoto-1363717602-612x612.jpg) no-repeat center center/cover;
+    background-size: cover;
+    background-position: center;
+}
+main {
+    background-color: transparent;
+    width: 420px;
+    border: 2px solid #rgba(255, 255, 255, 0.2);
+    padding: 30px 40px;
+    border-radius: 10px;
+    color: #fff;
+    box-shadow: 10px 5px 5px red;
+    text-align: center;
+}
+h1 {
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 700;
+}
+.input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.input-box div {
+    position: relative;
+}
+.input-box div input {
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.input-box div i {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: #888;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff4b2b;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: #ff3a1a;
+}
+button:active {
+    transform: scale(0.98);
+}
+button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 75, 43, 0.5);
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 75, 43, 0.5);
+}
+input::placeholder {
+    color: #aaa;
+}
+input[type="password"] {
+    letter-spacing: 2px;
+}
+input[type="email"] {
+    text-transform: lowercase;
+}
+input[type="email"]::-ms-input-placeholder {
+    text-transform: none;
+}
+input[type="email"]::-webkit-input-placeholder {
+    text-transform: none;
+}
+input[type="email"]:-ms-input-placeholder {
+    text-transform: none;
+}
+input[type="email"]:-moz-placeholder {
+    text-transform: none;
+}
+input[type="email"]::-moz-placeholder {
+    text-transform: none;
+}
+
+@media (max-width: 480px) {
+    main {
+        width: 90%;
+        padding: 20px;
+    }
+}
+@media (max-width: 320px) {
+    h1 {
+        font-size: 24px;
+    }
+    button {
+        font-size: 16px;
+    }
+}
+@import url('https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&display=swap');
+@import url('https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css');
+
